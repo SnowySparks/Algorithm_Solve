@@ -27,6 +27,7 @@ priority_queue<Ship> able; // 공격 목록
 
 void init();
 void add();
+void  /();
 void change(int id);
 void shoot(int t);
 void pre(int t);
